@@ -13,7 +13,7 @@ I build web applications and practical projects to solve real problems.
 
 ## 🛠 Tech Stack
 Frontend: React, HTML, CSS, JavaScript  
-Backend: Node.js, PHP  
+Backend: Node.js, PHP , Java ,SpringBoot
 Database: MongoDB, MySQL  
 Tools: Git, GitHub, Postman
 
