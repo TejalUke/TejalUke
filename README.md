@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Tejal 👋
 
-<!--
-**TejalUke/TejalUke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer (React + Node.js + PHP)
 
-Here are some ideas to get you started:
+I build web applications and practical projects to solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Work On
+- React.js Frontend Applications
+- Node.js Backend APIs
+- MongoDB / MySQL Databases
+- Real-time Chat Applications
+- Admin Dashboards
+
+## 🛠 Tech Stack
+Frontend: React, HTML, CSS, JavaScript  
+Backend: Node.js, PHP  
+Database: MongoDB, MySQL  
+Tools: Git, GitHub, Postman
+
+## 📌 Featured Projects
+- Matrimony Web Application
+- Cab Booking System
+- Employee Management System(basic Module)
