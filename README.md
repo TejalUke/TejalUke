@@ -1,6 +1,6 @@
 ## Hi, I'm Tejal 👋
 
-💻 Full Stack Developer (React + Node.js + PHP)
+💻 Full Stack Developer (React + PHP)
 
 I build web applications and practical projects to solve real problems.
 
@@ -13,7 +13,7 @@ I build web applications and practical projects to solve real problems.
 
 ## 🛠 Tech Stack
 Frontend: React, HTML, CSS, JavaScript  
-Backend: Node.js, PHP , Java ,SpringBoot
+Backend:  PHP , Java ,SpringBoot, Node.js
 Database: MongoDB, MySQL  
 Tools: Git, GitHub, Postman
 
